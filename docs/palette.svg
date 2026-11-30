@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="902" viewBox="0 0 1140 902" role="img" aria-label="JetBrains ThinkRail color palette, dark and light">
+<rect x="0" y="0" width="570" height="902" fill="#09090b"/>
+<rect x="570" y="0" width="570" height="902" fill="#ffffff"/>
+<text x="28" y="50" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#f4f4f5">Dark</text>
+<rect x="28" y="72" width="118" height="46" rx="6" fill="#09090b" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="28" y="134" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Background</text>
+<text x="28" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#09090b</text>
+<rect x="160" y="72" width="118" height="46" rx="6" fill="#101013" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="160" y="134" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Sidebar</text>
+<text x="160" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#101013</text>
+<rect x="292" y="72" width="118" height="46" rx="6" fill="#18181b" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="292" y="134" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Header</text>
+<text x="292" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#18181b</text>
+<rect x="424" y="72" width="118" height="46" rx="6" fill="#18181b" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="424" y="134" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Content</text>
+<text x="424" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#18181b</text>
+<rect x="28" y="170" width="118" height="46" rx="6" fill="#18181b" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="28" y="232" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Input</text>
+<text x="28" y="247" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#18181b</text>
+<rect x="160" y="170" width="118" height="46" rx="6" fill="#09090b" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="160" y="232" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Elevated</text>
+<text x="160" y="247" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#09090b</text>
+<rect x="292" y="170" width="118" height="46" rx="6" fill="#27272a" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="292" y="232" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Hover</text>
+<text x="292" y="247" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#27272a</text>
+<rect x="424" y="170" width="118" height="46" rx="6" fill="#27272a" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="424" y="232" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Border</text>
+<text x="424" y="247" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#27272a</text>
+<rect x="28" y="268" width="118" height="46" rx="6" fill="#3f3f46" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="28" y="330" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Strong border</text>
+<text x="28" y="345" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#3f3f46</text>
+<rect x="160" y="268" width="118" height="46" rx="6" fill="#f4f4f5" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="160" y="330" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Text</text>
+<text x="160" y="345" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#f4f4f5</text>
+<rect x="292" y="268" width="118" height="46" rx="6" fill="#babac1" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="292" y="330" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Muted text</text>
+<text x="292" y="345" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#babac1</text>
+<rect x="424" y="268" width="118" height="46" rx="6" fill="#71717a" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="424" y="330" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Hint text</text>
+<text x="424" y="345" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#71717a</text>
+<rect x="28" y="366" width="118" height="46" rx="6" fill="#8dff4f" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="28" y="428" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Accent</text>
+<text x="28" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#8dff4f</text>
+<rect x="160" y="366" width="118" height="46" rx="6" fill="#59d915" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="160" y="428" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Accent hover</text>
+<text x="160" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#59d915</text>
+<rect x="292" y="366" width="118" height="46" rx="6" fill="#8dff4f" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="292" y="428" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Accent fill</text>
+<text x="292" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#8dff4f</text>
+<rect x="424" y="366" width="118" height="46" rx="6" fill="#0a0a0a" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="424" y="428" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Text on accent</text>
+<text x="424" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#0a0a0a</text>
+<rect x="28" y="464" width="118" height="46" rx="6" fill="#6ac8ff" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="28" y="526" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Info</text>
+<text x="28" y="541" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#6ac8ff</text>
+<rect x="160" y="464" width="118" height="46" rx="6" fill="#41cb66" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="160" y="526" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Success</text>
+<text x="160" y="541" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#41cb66</text>
+<rect x="292" y="464" width="118" height="46" rx="6" fill="#ffd54b" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="292" y="526" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Warning</text>
+<text x="292" y="541" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#ffd54b</text>
+<rect x="424" y="464" width="118" height="46" rx="6" fill="#ff4b75" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="424" y="526" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Danger</text>
+<text x="424" y="541" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#ff4b75</text>
+<rect x="28" y="562" width="118" height="46" rx="6" fill="#e04267" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="28" y="624" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Danger hover</text>
+<text x="28" y="639" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#e04267</text>
+<rect x="160" y="562" width="118" height="46" rx="6" fill="#0a0a0a" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="160" y="624" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Text on danger</text>
+<text x="160" y="639" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#0a0a0a</text>
+<rect x="292" y="562" width="118" height="46" rx="6" fill="#6ac8ff" fill-opacity="0.149" stroke="#3f3f46" stroke-width="1"/>
+<text x="292" y="624" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Selection</text>
+<text x="292" y="639" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#6ac8ff26</text>
+<text x="28" y="680" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f4f4f5">Code syntax</text>
+<rect x="28" y="692" width="118" height="46" rx="6" fill="#e6edf3" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="28" y="754" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Code text</text>
+<text x="28" y="769" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#e6edf3</text>
+<rect x="160" y="692" width="118" height="46" rx="6" fill="#8b949e" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="160" y="754" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Comment</text>
+<text x="160" y="769" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#8b949e</text>
+<rect x="292" y="692" width="118" height="46" rx="6" fill="#ff7b72" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="292" y="754" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Keyword</text>
+<text x="292" y="769" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#ff7b72</text>
+<rect x="424" y="692" width="118" height="46" rx="6" fill="#a5d6ff" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="424" y="754" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">String</text>
+<text x="424" y="769" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#a5d6ff</text>
+<rect x="28" y="790" width="118" height="46" rx="6" fill="#79c0ff" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="28" y="852" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Number</text>
+<text x="28" y="867" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#79c0ff</text>
+<rect x="160" y="790" width="118" height="46" rx="6" fill="#d2a8ff" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="160" y="852" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Function</text>
+<text x="160" y="867" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#d2a8ff</text>
+<rect x="292" y="790" width="118" height="46" rx="6" fill="#ffa657" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="292" y="852" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Type</text>
+<text x="292" y="867" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#ffa657</text>
+<rect x="424" y="790" width="118" height="46" rx="6" fill="#7ee787" fill-opacity="1.000" stroke="#3f3f46" stroke-width="1"/>
+<text x="424" y="852" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#f4f4f5">Tag</text>
+<text x="424" y="867" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#babac1">#7ee787</text>
+<text x="598" y="50" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#27272a">Light</text>
+<rect x="598" y="72" width="118" height="46" rx="6" fill="#ffffff" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="598" y="134" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Background</text>
+<text x="598" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#ffffff</text>
+<rect x="730" y="72" width="118" height="46" rx="6" fill="#fafafa" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="730" y="134" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Sidebar</text>
+<text x="730" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#fafafa</text>
+<rect x="862" y="72" width="118" height="46" rx="6" fill="#f4f4f5" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="862" y="134" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Header</text>
+<text x="862" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#f4f4f5</text>
+<rect x="994" y="72" width="118" height="46" rx="6" fill="#e4e4e7" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="994" y="134" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Content</text>
+<text x="994" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#e4e4e7</text>
+<rect x="598" y="170" width="118" height="46" rx="6" fill="#f4f4f5" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="598" y="232" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Input</text>
+<text x="598" y="247" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#f4f4f5</text>
+<rect x="730" y="170" width="118" height="46" rx="6" fill="#ffffff" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="730" y="232" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Elevated</text>
+<text x="730" y="247" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#ffffff</text>
+<rect x="862" y="170" width="118" height="46" rx="6" fill="#d4d4d8" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="862" y="232" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Hover</text>
+<text x="862" y="247" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#d4d4d8</text>
+<rect x="994" y="170" width="118" height="46" rx="6" fill="#e4e4e7" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="994" y="232" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Border</text>
+<text x="994" y="247" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#e4e4e7</text>
+<rect x="598" y="268" width="118" height="46" rx="6" fill="#d4d4d8" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="598" y="330" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Strong border</text>
+<text x="598" y="345" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#d4d4d8</text>
+<rect x="730" y="268" width="118" height="46" rx="6" fill="#27272a" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="730" y="330" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Text</text>
+<text x="730" y="345" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#27272a</text>
+<rect x="862" y="268" width="118" height="46" rx="6" fill="#52525b" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="862" y="330" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Muted text</text>
+<text x="862" y="345" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#52525b</text>
+<rect x="994" y="268" width="118" height="46" rx="6" fill="#71717a" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="994" y="330" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Hint text</text>
+<text x="994" y="345" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#71717a</text>
+<rect x="598" y="366" width="118" height="46" rx="6" fill="#2a7314" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="598" y="428" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Accent</text>
+<text x="598" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#2a7314</text>
+<rect x="730" y="366" width="118" height="46" rx="6" fill="#59d915" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="730" y="428" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Accent hover</text>
+<text x="730" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#59d915</text>
+<rect x="862" y="366" width="118" height="46" rx="6" fill="#8dff4f" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="862" y="428" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Accent fill</text>
+<text x="862" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#8dff4f</text>
+<rect x="994" y="366" width="118" height="46" rx="6" fill="#000000" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="994" y="428" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Text on accent</text>
+<text x="994" y="443" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#000000</text>
+<rect x="598" y="464" width="118" height="46" rx="6" fill="#2265cf" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="598" y="526" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Info</text>
+<text x="598" y="541" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#2265cf</text>
+<rect x="730" y="464" width="118" height="46" rx="6" fill="#167230" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="730" y="526" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Success</text>
+<text x="730" y="541" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#167230</text>
+<rect x="862" y="464" width="118" height="46" rx="6" fill="#946300" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="862" y="526" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Warning</text>
+<text x="862" y="541" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#946300</text>
+<rect x="994" y="464" width="118" height="46" rx="6" fill="#d02533" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="994" y="526" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Danger</text>
+<text x="994" y="541" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#d02533</text>
+<rect x="598" y="562" width="118" height="46" rx="6" fill="#b7212d" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="598" y="624" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Danger hover</text>
+<text x="598" y="639" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#b7212d</text>
+<rect x="730" y="562" width="118" height="46" rx="6" fill="#ffffff" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="730" y="624" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Text on danger</text>
+<text x="730" y="639" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#ffffff</text>
+<rect x="862" y="562" width="118" height="46" rx="6" fill="#6b57ff" fill-opacity="0.220" stroke="#d4d4d8" stroke-width="1"/>
+<text x="862" y="624" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Selection</text>
+<text x="862" y="639" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#6b57ff38</text>
+<text x="598" y="680" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#27272a">Code syntax</text>
+<rect x="598" y="692" width="118" height="46" rx="6" fill="#24292f" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="598" y="754" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Code text</text>
+<text x="598" y="769" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#24292f</text>
+<rect x="730" y="692" width="118" height="46" rx="6" fill="#6e7781" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="730" y="754" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Comment</text>
+<text x="730" y="769" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#6e7781</text>
+<rect x="862" y="692" width="118" height="46" rx="6" fill="#cf222e" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="862" y="754" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Keyword</text>
+<text x="862" y="769" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#cf222e</text>
+<rect x="994" y="692" width="118" height="46" rx="6" fill="#0a3069" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="994" y="754" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">String</text>
+<text x="994" y="769" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#0a3069</text>
+<rect x="598" y="790" width="118" height="46" rx="6" fill="#0550ae" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="598" y="852" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Number</text>
+<text x="598" y="867" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#0550ae</text>
+<rect x="730" y="790" width="118" height="46" rx="6" fill="#8250df" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="730" y="852" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Function</text>
+<text x="730" y="867" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#8250df</text>
+<rect x="862" y="790" width="118" height="46" rx="6" fill="#953800" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="862" y="852" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Type</text>
+<text x="862" y="867" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#953800</text>
+<rect x="994" y="790" width="118" height="46" rx="6" fill="#116329" fill-opacity="1.000" stroke="#d4d4d8" stroke-width="1"/>
+<text x="994" y="852" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#27272a">Tag</text>
+<text x="994" y="867" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#52525b">#116329</text>
+</svg>
