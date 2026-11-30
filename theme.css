@@ -417,6 +417,12 @@ body {
   --scrollbar-active-thumb-bg: var(--tr-border-strong);
 }
 
+/* With "Translucent window" on, Obsidian sets --divider-color to rgba(0, 0, 0, 0.15) on the body.
+   That beats .theme-dark and is invisible on a dark surface, so restore a visible divider. */
+.theme-dark.is-translucent:not(.is-fullscreen) {
+  --divider-color: var(--tr-border-strong);
+}
+
 /* ---------- Layout and surfaces ---------- */
 .app-container,
 .horizontal-main-container,
