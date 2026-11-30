@@ -462,7 +462,8 @@ body {
 .workspace-tabs .workspace-tab-header-container {
   border-bottom: 1px solid var(--tr-border);
 }
-.workspace-leaf-content[data-type="markdown"] .view-header {
+/* Not on phones, where Obsidian floats the header over the note and styles it itself */
+body:not(.is-phone) .workspace-leaf-content[data-type="markdown"] .view-header {
   background-color: var(--tr-background);
   border-bottom: 1px solid var(--tr-border);
 }
@@ -613,13 +614,15 @@ body {
 }
 
 /* ---------- Buttons and inputs ---------- */
-button:not(.clickable-icon):not(.mod-cta):not(.mod-warning) {
+/* Flat bordered buttons are desktop only: on mobile Obsidian's touch-sized buttons keep their
+   shape and only take the theme's colors through the variables above. */
+body:not(.is-mobile) button:not(.clickable-icon):not(.mod-cta):not(.mod-warning) {
   background-color: var(--tr-input);
   border: 1px solid var(--tr-border);
   box-shadow: none;
   border-radius: var(--radius-s);
 }
-button:not(.clickable-icon):not(.mod-cta):not(.mod-warning):hover {
+body:not(.is-mobile) button:not(.clickable-icon):not(.mod-cta):not(.mod-warning):hover {
   background-color: var(--tr-hover);
   border-color: var(--tr-border-strong);
   box-shadow: none;
