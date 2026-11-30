@@ -156,8 +156,19 @@ if [ "$CREATE_RELEASE" -eq 1 ]; then
   git show "$TAG:manifest.json" > "$ASSET_DIR/manifest.json"
   git show "$TAG:theme.css" > "$ASSET_DIR/theme.css"
   [ -s "$ASSET_DIR/theme.css" ] || fail "Tagged theme.css is empty."
+  # Notes list the commit subjects since the previous tag. GitHub's generated notes only list
+  # merged pull requests, so they come out empty when changes are pushed straight to main.
+  PREVIOUS_TAG=$(git describe --tags --abbrev=0 "$TAG^" 2>/dev/null || true)
+  if [ -n "$PREVIOUS_TAG" ]; then RANGE="$PREVIOUS_TAG..$TAG"; else RANGE="$TAG"; fi
+  NOTES_FILE="$ASSET_DIR/notes.md"
+  git log --no-merges --pretty='- %s' "$RANGE" | grep -v '^- chore(release): bump to ' > "$NOTES_FILE" || true
+  [ -s "$NOTES_FILE" ] || printf -- '- No changes since %s.\n' "${PREVIOUS_TAG:-the start}" > "$NOTES_FILE"
+  if [ -n "$PREVIOUS_TAG" ]; then
+    REPO_URL=$(gh repo view --json url --jq .url)
+    printf '\n**Full Changelog**: %s/compare/%s...%s\n' "$REPO_URL" "$PREVIOUS_TAG" "$TAG" >> "$NOTES_FILE"
+  fi
   gh release create "$TAG" "$ASSET_DIR/manifest.json" "$ASSET_DIR/theme.css" \
-    --verify-tag --title "$TAG" --generate-notes
+    --verify-tag --title "$TAG" --notes-file "$NOTES_FILE"
   printf 'GitHub release created: %s\n' "$TAG"
 fi
 
