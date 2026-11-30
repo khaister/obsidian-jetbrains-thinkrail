@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-jetbrains-thinkrail",
+  "private": true,
+  "scripts": {
+    "lint": "stylelint \"theme.css\""
+  },
+  "devDependencies": {
+    "stylelint": "^17.0.0",
+    "stylelint-config-obsidianmd": "^0.1.0"
+  }
+}

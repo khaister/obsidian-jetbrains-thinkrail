@@ -922,11 +922,14 @@ body.tr-velocity-lists :is(.markdown-rendered, .markdown-source-view.mod-cm6) .l
   width: 1rem;
 }
 /* Reading view places the parent bullet 0.8em before its text. Include the
-   dash's 0.125rem shift and half the guide width to align their centers. */
-body.tr-velocity-lists .markdown-rendered li:not(.task-list-item):has(> .list-bullet) > :is(ul, ol)::before {
+   dash's 0.125rem shift and half the guide width to align their centers. Only bulleted
+   items carry a .list-bullet, so `ul > li` stands in for :has(> .list-bullet). RTL uses
+   Obsidian's own direction classes because :dir() needs a newer Electron. */
+body.tr-velocity-lists .markdown-rendered ul > li:not(.task-list-item) > :is(ul, ol)::before {
   inset-inline-start: calc(-0.8em - 0.125rem - var(--indentation-guide-width) / 2);
 }
-body.tr-velocity-lists .markdown-rendered li:not(.task-list-item):has(> .list-bullet) > :is(ul, ol):dir(rtl)::before {
+body.tr-velocity-lists:is(.mod-rtl, .is-rtl, .rtl) .markdown-rendered ul > li:not(.task-list-item) > :is(ul, ol)::before,
+body.tr-velocity-lists .markdown-rendered:is(.is-rtl, .rtl) ul > li:not(.task-list-item) > :is(ul, ol)::before {
   inset-inline-start: calc(-0.8em + 0.125rem - var(--indentation-guide-width) / 2);
 }
 body.tr-velocity-lists .markdown-source-view.mod-cm6 .cm-formatting-list-ul {
