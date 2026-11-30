@@ -573,6 +573,13 @@ body {
   color: var(--tr-accent);
 }
 
+/* Stacked sidebar groups: only the top group gets Obsidian's start padding (for the window
+   controls), so the icons of the groups below sat flush against the sidebar edge. */
+.mod-left-split .workspace-tabs:not(.mod-top-left-space) .workspace-tab-header-container,
+.mod-right-split .workspace-tabs:not(.mod-top-left-space) .workspace-tab-header-container {
+  padding-inline-start: var(--size-4-2);
+}
+
 /* ---------- Scrollbars ---------- */
 ::-webkit-scrollbar {
   width: 6px;
