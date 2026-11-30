@@ -161,7 +161,7 @@ if [ "$CREATE_RELEASE" -eq 1 ]; then
   PREVIOUS_TAG=$(git describe --tags --abbrev=0 "$TAG^" 2>/dev/null || true)
   if [ -n "$PREVIOUS_TAG" ]; then RANGE="$PREVIOUS_TAG..$TAG"; else RANGE="$TAG"; fi
   NOTES_FILE="$ASSET_DIR/notes.md"
-  git log --no-merges --pretty='- %s' "$RANGE" | grep -v '^- chore(release): bump to ' > "$NOTES_FILE" || true
+  git log --no-merges --pretty='- %h %s' "$RANGE" | grep -v '^- [0-9a-f]* chore(release): bump to ' > "$NOTES_FILE" || true
   [ -s "$NOTES_FILE" ] || printf -- '- No changes since %s.\n' "${PREVIOUS_TAG:-the start}" > "$NOTES_FILE"
   if [ -n "$PREVIOUS_TAG" ]; then
     REPO_URL=$(gh repo view --json url --jq .url)

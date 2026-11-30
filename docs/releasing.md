@@ -10,4 +10,4 @@ make release ARGS="--version 2026.1118.1"
 
 `--dry-run` uses local tags and does not change files or publish anything. Use `ARGS="--no-release"` to push without publishing, or `ARGS="--release-only 2026.1118.1"` to publish an existing tag using its original files. Run `./scripts/release.sh --help` for all options.
 
-Release notes list the commit subjects since the previous tag, without the version bump commit, followed by a link to the full changelog. Write clear commit subjects, since they become the notes.
+Release notes list each commit's short hash and subject since the previous tag, without the version bump commit, followed by a link to the full changelog. Write clear commit subjects, since they become the notes.
