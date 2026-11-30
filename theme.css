@@ -156,12 +156,13 @@ body {
   --tr-accent-hover: #59d915;
   --tr-accent-solid: #8dff4f;
   --tr-on-accent: #0a0a0a;
-  --tr-toggle-on-track: #263b22;
-  --tr-toggle-on-border: #4d6745;
-  --tr-toggle-off-border: #62626d;
   --tr-info: #6ac8ff;
   --tr-success: #41cb66;
   --tr-danger: #ff4b75;
+  --tr-danger-hover: #e04267;
+  --tr-on-danger: #0a0a0a;
+  --tr-danger-rgb: 255, 75, 117;
+  --tr-success-rgb: 65, 203, 102;
   --tr-warning: #ffd54b;
   --tr-selection: rgba(106, 200, 255, 0.15);
 
@@ -202,12 +203,13 @@ body {
   --tr-accent-hover: #59d915;
   --tr-accent-solid: #8dff4f;
   --tr-on-accent: #000000;
-  --tr-toggle-on-track: #dcebd5;
-  --tr-toggle-on-border: #92ad83;
-  --tr-toggle-off-border: #a1a1aa;
   --tr-info: #2265cf;
   --tr-success: #167230;
   --tr-danger: #d02533;
+  --tr-danger-hover: #b7212d;
+  --tr-on-danger: #ffffff;
+  --tr-danger-rgb: 208, 37, 51;
+  --tr-success-rgb: 22, 114, 48;
   --tr-warning: #946300;
   --tr-selection: rgba(107, 87, 255, 0.22);
 
@@ -277,6 +279,8 @@ body {
   --color-blue: var(--tr-info);
   --color-purple: var(--tr-syn-function);
   --color-pink: var(--tr-danger);
+  --color-red-rgb: var(--tr-danger-rgb);
+  --color-green-rgb: var(--tr-success-rgb);
   --color-accent: var(--tr-accent-solid);
   --color-accent-1: var(--tr-accent-solid);
   --color-accent-2: var(--tr-accent-hover);
@@ -401,6 +405,12 @@ body {
   --icon-opacity: 1;
   --icon-opacity-hover: 1;
   --icon-opacity-active: 1;
+  --focus-ring-color: var(--tr-accent);
+  --canvas-color: var(--tr-hint);
+  --canvas-dot-pattern: var(--tr-border-strong);
+  --graph-line: var(--tr-border-strong);
+  --drag-ghost-background: var(--tr-elevated);
+  --drag-ghost-text-color: var(--tr-text);
   --indentation-guide-color: var(--tr-border);
   --indentation-guide-color-active: var(--tr-border-strong);
 
@@ -627,7 +637,11 @@ button.mod-cta:hover {
 }
 button.mod-warning {
   background-color: var(--tr-danger);
-  color: #ffffff;
+  color: var(--tr-on-danger);
+  box-shadow: none;
+}
+button.mod-warning:hover {
+  background-color: var(--tr-danger-hover);
   box-shadow: none;
 }
 input[type="text"],
@@ -727,14 +741,14 @@ body.tr-properties-zebra .metadata-property:nth-child(even) {
   letter-spacing: 0.05em;
 }
 
-/* Toggles: muted tracks, accent thumbs and a 1px inset border. */
+/* Toggles: neutral tracks, accent tints when on, accent thumbs and a 1px inset border. */
 .checkbox-container {
   background-color: var(--tr-border-strong);
-  box-shadow: inset 0 0 0 1px var(--tr-toggle-off-border);
+  box-shadow: inset 0 0 0 1px var(--tr-hint);
 }
 .checkbox-container.is-enabled {
-  background-color: var(--tr-toggle-on-track);
-  box-shadow: inset 0 0 0 1px var(--tr-toggle-on-border);
+  background-color: color-mix(in srgb, var(--tr-accent) 20%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tr-accent) 40%, transparent);
 }
 .checkbox-container.is-enabled::after {
   background-color: var(--tr-accent);
