@@ -1,0 +1,33 @@
+name: CSS lint
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - theme.css
+      - .stylelintrc.json
+      - package.json
+      - package-lock.json
+      - scripts/lint.sh
+      - .github/workflows/lint.yml
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Lint with Obsidian's review rules
+        run: npm run lint

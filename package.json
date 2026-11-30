@@ -2,7 +2,7 @@
   "name": "obsidian-jetbrains-thinkrail",
   "private": true,
   "scripts": {
-    "lint": "stylelint \"theme.css\""
+    "lint": "scripts/lint.sh"
   },
   "devDependencies": {
     "stylelint": "^17.0.0",
