@@ -56,6 +56,32 @@ settings:
         description: Replace unordered list bullets with muted, rounded dashes in Reading view and Live Preview.
         type: class-toggle
         default: false
+    -
+        id: tr-done-tasks
+        title: Completed tasks
+        description: How the text of a checked task looks.
+        type: class-select
+        allowEmpty: false
+        default: tr-done-crossed
+        options:
+            -
+                label: Crossed through
+                value: tr-done-crossed
+            -
+                label: Leave unchanged
+                value: tr-done-unchanged
+            -
+                label: Dimmed
+                value: tr-done-dimmed
+    -
+        id: tr-done-dimmed-color
+        title: Dimmed task color
+        description: Text color of checked tasks when Completed tasks is set to Dimmed.
+        type: variable-themed-color
+        format: hex
+        opacity: false
+        default-light: '#71717a'
+        default-dark: '#71717a'
 */
 
 /* ---------- Tokens shared by both schemes ---------- */
@@ -980,6 +1006,17 @@ body.tr-velocity-lists .markdown-source-view.mod-cm6 .cm-formatting-list-ul {
 /* Footnote references are badges, which already read as links. */
 .markdown-rendered .footnote-ref a {
   text-decoration: none;
+}
+
+/* Completed task text. "Crossed through" is Obsidian's own default (line-through, muted), so it
+   needs no rule. */
+body.tr-done-unchanged {
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--text-normal);
+}
+body.tr-done-dimmed {
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--tr-done-dimmed-color, var(--tr-hint));
 }
 
 /* Task list: accent fill when done */

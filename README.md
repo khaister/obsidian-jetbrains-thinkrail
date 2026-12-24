@@ -20,6 +20,8 @@ Install [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) pl
 | Property line gap | Slider, 0 to 16px (default 2px) | Space on each side of the line. Applies to the solid and dotted options. |
 | Velocity-style tables | Experimental toggle (off by default) | Full-width tables with muted headers, a strong header rule, vertical dividers and subtle alternating rows. Applies in Reading view and Live Preview. |
 | Velocity-style lists | Experimental toggle (off by default) | Muted, rounded dashes for unordered list bullets in Reading view and Live Preview. |
+| Completed tasks | Dropdown | How the text of a checked task looks: crossed through (default, as in Obsidian), leave unchanged, or dimmed to a faint gray without the line. |
+| Dimmed task color | Color picker, light and dark | Text color for checked tasks when Completed tasks is set to Dimmed. Defaults to the faint hint gray. |
 
 The optional table and list styles are inspired by [Velocity by Floodlight](https://github.com/Gonzalo-D-Sales/obsidian-velocity), implemented with ThinkRail's colors. Enable either style independently.
 
