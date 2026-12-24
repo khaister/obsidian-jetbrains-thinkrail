@@ -317,6 +317,13 @@ body {
   --code-tag: var(--tr-syn-tag);
   --code-value: var(--tr-syn-number);
 
+  /* Inline code and footnote reference shape. Obsidian 1.16's selectors for these outrank
+     plain element rules in Live Preview, so set them through its variables. */
+  --code-inline-padding-x: 4px;
+  --code-inline-padding-y: 2px;
+  --code-inline-radius: 2px;
+  --footnote-ref-radius: var(--radius-s);
+
   /* Blockquote */
   --blockquote-border-thickness: 2px;
   --blockquote-border-color: color-mix(in srgb, var(--tr-accent) 40%, transparent);
@@ -969,6 +976,10 @@ body.tr-velocity-lists .markdown-source-view.mod-cm6 .cm-formatting-list-ul {
 .cm-s-obsidian .cm-hmd-internal-link,
 .cm-s-obsidian .cm-link {
   text-decoration: underline;
+}
+/* Footnote references are badges, which already read as links. */
+.markdown-rendered .footnote-ref a {
+  text-decoration: none;
 }
 
 /* Task list: accent fill when done */
